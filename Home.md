@@ -2,6 +2,7 @@ Welcome to the sam wiki!
 Only in French atm.
 
 Taches en cours :
+
         problème avec accepter qui n'apparait pas???
 		=> augmenter le time out? => un peu léger comme solution... 
 			=> retenter le tout? get + accept
